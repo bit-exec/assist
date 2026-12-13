@@ -1,0 +1,24 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+release/
+dist-electron/
+*.log
+
+# Environment & Secrets
+.env
+.env.*
+
+# OS Junk
+.DS_Store
+Thumbs.db
+
+# Android Studio / Gradle Generated Artifacts (keep android/ project & gradlew tracked)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/.idea/
+android/*.iml
+android/app/*.iml
