@@ -11,7 +11,7 @@
     "electron:start": "npm run build && electron .",
     "electron:only": "electron .",
     "cap:sync": "npm run build && npx cap sync",
-    "dist:win": "npm run build && electron-builder --win"
+    "dist:win": "npm run build && electron-builder --win --publish never"
   },
   "dependencies": {
     "@capacitor/core": "^8.3.0",
@@ -41,6 +41,7 @@
   "build": {
     "appId": "com.vyom.secondbrain",
     "productName": "V.Y.O.M.",
+    "publish": null,
     "directories": {
       "output": "release"
     },
